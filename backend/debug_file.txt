@@ -1,0 +1,812 @@
+SKILLS FILTERING DEBUG LOG - Search started at 2025-09-04 19:41:56
+================================================================================
+
+================================================================================
+SKILLS FILTERING DEBUG - 2025-09-04 19:41:57
+================================================================================
+Expected Skills (Job Description): Docker Java
+Candidate Name: Gentle Flamingo
+Candidate Skills: Java, Agile
+Similarity Score: 0.7886
+================================================================================
+
+================================================================================
+SKILLS FILTERING DEBUG - 2025-09-04 19:41:57
+================================================================================
+Expected Skills (Job Description): Docker Java
+Candidate Name: Eager Rabbit
+Candidate Skills: Java, JavaScript, Python, SQL
+Similarity Score: 0.7391
+================================================================================
+
+================================================================================
+SKILLS FILTERING DEBUG - 2025-09-04 19:41:57
+================================================================================
+Expected Skills (Job Description): Docker Java
+Candidate Name: Intelligent Elephant
+Candidate Skills: Django, Node JS, React, Redux
+Similarity Score: 0.6367
+================================================================================
+
+================================================================================
+SKILLS FILTERING DEBUG - 2025-09-04 19:41:57
+================================================================================
+Expected Skills (Job Description): Docker Java
+Candidate Name: Smart Hamster
+Candidate Skills: Amazon Web Services, Django, HTML/CSS, Python, React, React Native, Redux, TypeScript, Cypress, Jest, Redis
+Similarity Score: 0.6628
+================================================================================
+
+================================================================================
+SKILLS FILTERING DEBUG - 2025-09-04 19:41:57
+================================================================================
+Expected Skills (Job Description): Docker Java
+Candidate Name: Graceful Narwhal
+Candidate Skills: HTML/CSS, Java, JavaScript, Node JS, Agile
+Similarity Score: 0.6940
+================================================================================
+
+================================================================================
+SKILLS FILTERING DEBUG - 2025-09-04 19:41:57
+================================================================================
+Expected Skills (Job Description): Docker Java
+Candidate Name: Sincere Yeti
+Candidate Skills: Amazon Web Services, Docker, Java, Python, Vue JS
+Similarity Score: 0.7978
+================================================================================
+
+================================================================================
+SKILLS FILTERING DEBUG - 2025-09-04 19:41:57
+================================================================================
+Expected Skills (Job Description): Docker Java
+Candidate Name: Sassy Flamingo
+Candidate Skills: Angular, NET, SQL
+Similarity Score: 0.5870
+================================================================================
+
+================================================================================
+SKILLS FILTERING DEBUG - 2025-09-04 19:41:57
+================================================================================
+Expected Skills (Job Description): Docker Java
+Candidate Name: Smart Buffalo
+Candidate Skills: JavaScript, REST APIs, C#, React, Java, Angular
+Similarity Score: 0.6699
+================================================================================
+
+================================================================================
+SKILLS FILTERING DEBUG - 2025-09-04 19:41:57
+================================================================================
+Expected Skills (Job Description): Docker Java
+Candidate Name: Energetic Viper
+Candidate Skills: Node JS, Kubernetes, Docker, React, SQL, Agile, Amazon Web Services, Jenkins, Java, REST APIs, Kafka, Microservices, Angular, HTML/CSS, MongoDB
+Similarity Score: 0.7129
+================================================================================
+
+================================================================================
+SKILLS FILTERING DEBUG - 2025-09-04 19:41:57
+================================================================================
+Expected Skills (Job Description): Docker Java
+Candidate Name: Strong Lion
+Candidate Skills: Bootstrap, JavaScript, Laravel, React, Express, Django, Java, Python, Node JS
+Similarity Score: 0.6602
+================================================================================
+
+================================================================================
+SKILLS FILTERING DEBUG - 2025-09-04 19:41:57
+================================================================================
+Expected Skills (Job Description): Docker Java
+Candidate Name: Mischievous Emu
+Candidate Skills: WebSockets, React, Express, GoLang, Agile, Node JS
+Similarity Score: 0.6708
+================================================================================
+
+================================================================================
+SKILLS FILTERING DEBUG - 2025-09-04 19:41:57
+================================================================================
+Expected Skills (Job Description): Docker Java
+Candidate Name: Graceful Vulture
+Candidate Skills: Java, React, Redux, SQL, Agile, Angular
+Similarity Score: 0.7095
+================================================================================
+
+================================================================================
+SKILLS FILTERING DEBUG - 2025-09-04 19:41:57
+================================================================================
+Expected Skills (Job Description): Docker Java
+Candidate Name: Sincere Ostrich
+Candidate Skills: PHP, Node JS, React
+Similarity Score: 0.6312
+================================================================================
+
+================================================================================
+SKILLS FILTERING DEBUG - 2025-09-04 19:41:57
+================================================================================
+Expected Skills (Job Description): Docker Java
+Candidate Name: Incredible
+Candidate Skills: Bootstrap, SQL, Arduino, Laravel, PHP, Java, Python, Pandas, Vue JS, TypeScript
+Similarity Score: 0.6529
+================================================================================
+
+================================================================================
+SKILLS FILTERING DEBUG - 2025-09-04 19:41:57
+================================================================================
+Expected Skills (Job Description): Docker Java
+Candidate Name: Happy Yeti
+Candidate Skills: Java, Kotlin, React, React Native, Swift, Swift UI, Agile
+Similarity Score: 0.6944
+================================================================================
+
+================================================================================
+SKILLS FILTERING DEBUG - 2025-09-04 19:41:57
+================================================================================
+Expected Skills (Job Description): Docker Java
+Candidate Name: Reliable
+Candidate Skills: SQL, REST APIs, Jest, Nest JS, React Native, PHP, HTML/CSS, Express, React, TailwindCSS, PostgreSQL, Next JS, Node JS, Angular, TypeScript
+Similarity Score: 0.6209
+================================================================================
+
+================================================================================
+SKILLS FILTERING DEBUG - 2025-09-04 19:41:57
+================================================================================
+Expected Skills (Job Description): Docker Java
+Candidate Name: Curious Koala
+Candidate Skills: Bootstrap, JavaScript, MongoDB, Wix, React, Express, HTML/CSS, Java, UI/UX Design, Node JS
+Similarity Score: 0.6663
+================================================================================
+
+================================================================================
+SKILLS FILTERING DEBUG - 2025-09-04 19:41:57
+================================================================================
+Expected Skills (Job Description): Docker Java
+Candidate Name: Magical Yak
+Candidate Skills: Flutter, Next JS, PHP, React, Redux, Dart
+Similarity Score: 0.6341
+================================================================================
+
+================================================================================
+SKILLS FILTERING DEBUG - 2025-09-04 19:41:57
+================================================================================
+Expected Skills (Job Description): Docker Java
+Candidate Name: Talented Monkey
+Candidate Skills: NLP, Bootstrap, Machine Learning, C#, HTML/CSS, Python, Pandas, NET, Matplotlib
+Similarity Score: 0.5892
+================================================================================
+
+================================================================================
+SKILLS FILTERING DEBUG - 2025-09-04 19:41:57
+================================================================================
+Expected Skills (Job Description): Docker Java
+Candidate Name: Enthusiastic Buffalo
+Candidate Skills: SQL, JavaScript, C++, HTML/CSS, Java, Adobe Software, Vue JS
+Similarity Score: 0.6430
+================================================================================
+
+================================================================================
+SKILLS FILTERING DEBUG - 2025-09-04 19:41:57
+================================================================================
+Expected Skills (Job Description): Docker Java
+Candidate Name: Clever Hedgehog
+Candidate Skills: SQL, Node JS, Neo4j, Redux, MongoDB, Redis, Nest JS, Azure, React, Express, Java, PostgreSQL, GraphQL
+Similarity Score: 0.6431
+================================================================================
+
+================================================================================
+SKILLS FILTERING DEBUG - 2025-09-04 19:41:57
+================================================================================
+Expected Skills (Job Description): Docker Java
+Candidate Name: Thoughtful Yeti
+Candidate Skills: SQL, JavaScript, Jest, Nest JS, React, Java, PostgreSQL, Node JS, TypeScript
+Similarity Score: 0.6612
+================================================================================
+
+================================================================================
+SKILLS FILTERING DEBUG - 2025-09-04 19:41:57
+================================================================================
+Expected Skills (Job Description): Docker Java
+Candidate Name: Zealous
+Candidate Skills: REST APIs, React, Java, Agile, SQL, JavaScript, MongoDB, C#, OAuth, Photoshop, TypeScript, Microservices, Kubernetes, Redux, C++, Docker, HTML/CSS, NoSQL, Python, Angular, Kotlin, Bootstrap, Illustrator, Amazon Web Services, PHP, Xamarin, Node JS
+Similarity Score: 0.6590
+================================================================================
+
+================================================================================
+SKILLS FILTERING DEBUG - 2025-09-04 19:41:57
+================================================================================
+Expected Skills (Job Description): Docker Java
+Candidate Name: Fearless Monkey
+Candidate Skills: Bootstrap, Java, JavaScript, Laravel, MongoDB, PHP, React, React Native, Redux, SQL, Swift, TypeScript, Unity, Angular, NET, Jest
+Similarity Score: 0.6657
+================================================================================
+
+================================================================================
+SKILLS FILTERING DEBUG - 2025-09-04 19:41:57
+================================================================================
+Expected Skills (Job Description): Docker Java
+Candidate Name: Reliable
+Candidate Skills: SQL, JavaScript, REST APIs, C#, Azure, PHP, HTML/CSS, React, Java, Python, Next JS
+Similarity Score: 0.6496
+================================================================================
+
+================================================================================
+SKILLS FILTERING DEBUG - 2025-09-04 19:41:57
+================================================================================
+Expected Skills (Job Description): Docker Java
+Candidate Name: Spirited Newt
+Candidate Skills: Docker, Django, NLP, Python, SQL, Agile, Jenkins, PostgreSQL, REST APIs
+Similarity Score: 0.7673
+================================================================================
+
+================================================================================
+SKILLS FILTERING DEBUG - 2025-09-04 19:41:57
+================================================================================
+Expected Skills (Job Description): Docker Java
+Candidate Name: Brave Platypus
+Candidate Skills: Bootstrap, Django, GraphQL, HTML/CSS, Java, MongoDB, Next JS, Node JS, React, Redux, SQL, TypeScript, Mocha, Jest, PostgreSQL, OAuth, REST APIs
+Similarity Score: 0.6463
+================================================================================
+
+================================================================================
+SKILLS FILTERING DEBUG - 2025-09-04 19:41:57
+================================================================================
+Expected Skills (Job Description): Docker Java
+Candidate Name: Friendly Zebra
+Candidate Skills: JavaScript, Node JS, REST APIs, Amazon Web Services, Project Management, React, Express, Java, Next JS, GraphQL, Angular, TypeScript
+Similarity Score: 0.6716
+================================================================================
+
+================================================================================
+SKILLS FILTERING DEBUG - 2025-09-04 19:41:57
+================================================================================
+Expected Skills (Job Description): Docker Java
+Candidate Name: Magical Antelope
+Candidate Skills: SQL, Fast API, REST APIs, Amazon Web Services, Express, PostgreSQL, Data Analysis, Node JS, NET
+Similarity Score: 0.6365
+================================================================================
+
+================================================================================
+SKILLS FILTERING DEBUG - 2025-09-04 19:41:57
+================================================================================
+Expected Skills (Job Description): Docker Java
+Candidate Name: Hilarious Cat
+Candidate Skills: Java, JavaScript, React
+Similarity Score: 0.7528
+================================================================================
+
+================================================================================
+SKILLS FILTERING DEBUG - 2025-09-04 19:41:57
+================================================================================
+Expected Skills (Job Description): Docker Java
+Candidate Name: Clever Dolphin
+Candidate Skills: C#, Excel, Power BI, Python
+Similarity Score: 0.6038
+================================================================================
+
+================================================================================
+SKILLS FILTERING DEBUG - 2025-09-04 19:41:57
+================================================================================
+Expected Skills (Job Description): Docker Java
+Candidate Name: Energetic Unicorn
+Candidate Skills: Excel, React
+Similarity Score: 0.5858
+================================================================================
+
+================================================================================
+SKILLS FILTERING DEBUG - 2025-09-04 19:41:57
+================================================================================
+Expected Skills (Job Description): Docker Java
+Candidate Name: Curious Goat
+Candidate Skills: Node JS, Python, React, Redux, Elasticsearch, REST APIs, Kibana
+Similarity Score: 0.6597
+================================================================================
+
+================================================================================
+SKILLS FILTERING DEBUG - 2025-09-04 19:41:57
+================================================================================
+Expected Skills (Job Description): Docker Java
+Candidate Name: Incredible Viper
+Candidate Skills: Bootstrap, JavaScript, SQL, Arduino, C#, Project Management, Excel, PHP, HTML/CSS, React, Java, PostgreSQL, Next JS, C
+Similarity Score: 0.6547
+================================================================================
+
+================================================================================
+SKILLS FILTERING DEBUG - 2025-09-04 19:41:57
+================================================================================
+Expected Skills (Job Description): Docker Java
+Candidate Name: Courageous Goat
+Candidate Skills: Bootstrap, JavaScript, WebSockets, Amazon Web Services, Redux, Cypress, C#, Azure, HTML/CSS, React, Java, Next JS, Node JS, TypeScript
+Similarity Score: 0.6671
+================================================================================
+
+================================================================================
+SKILLS FILTERING DEBUG - 2025-09-04 19:41:57
+================================================================================
+Expected Skills (Job Description): Docker Java
+Candidate Name: 
+Candidate Skills: Bootstrap, Django, HTML/CSS, Java, JavaScript, MongoDB, Python, React, SQL, PostgreSQL, TailwindCSS, GitLab CI
+Similarity Score: 0.6639
+================================================================================
+
+================================================================================
+SKILLS FILTERING DEBUG - 2025-09-04 19:41:57
+================================================================================
+Expected Skills (Job Description): Docker Java
+Candidate Name: Clever Raccoon
+Candidate Skills: Amazon Web Services, Java, Photoshop, Illustrator, JavaScript, React, TypeScript, UI/UX Design, REST APIs
+Similarity Score: 0.6999
+================================================================================
+
+================================================================================
+SKILLS FILTERING DEBUG - 2025-09-04 19:41:57
+================================================================================
+Expected Skills (Job Description): Docker Java
+Candidate Name: Adorable Yak
+Candidate Skills: Excel, Java, React, React Native, REST APIs
+Similarity Score: 0.6704
+================================================================================
+
+================================================================================
+SKILLS FILTERING DEBUG - 2025-09-04 19:41:57
+================================================================================
+Expected Skills (Job Description): Docker Java
+Candidate Name: Hopeful
+Candidate Skills: Java
+Similarity Score: 0.8276
+================================================================================
+
+================================================================================
+SKILLS FILTERING DEBUG - 2025-09-04 19:41:57
+================================================================================
+Expected Skills (Job Description): Docker Java
+Candidate Name: Intelligent Wombat
+Candidate Skills: REST APIs, Jest, React, Java, PostgreSQL, SQL, JavaScript, MongoDB, React Native, Express, Mocha, TailwindCSS, Node JS, Laravel, Kubernetes, Redux, CircleCI, Django, Python, Google Cloud Platform, Flask, Angular, NLP, Amazon Web Services, PHP, Vue JS
+Similarity Score: 0.6524
+================================================================================
+
+================================================================================
+SKILLS FILTERING DEBUG - 2025-09-04 19:41:57
+================================================================================
+Expected Skills (Job Description): Docker Java
+Candidate Name: Incredible Snake
+Candidate Skills: Google Cloud Platform, Agile, Jest, PHP, Azure, React, Angular, HTML/CSS, Shopify Development, Photoshop, Java, TypeScript, Redux, Node JS, Jenkins, SQL, Bootstrap, Python, Django, JavaScript, REST APIs, Figma
+Similarity Score: 0.6534
+================================================================================
+
+================================================================================
+SKILLS FILTERING DEBUG - 2025-09-04 19:41:57
+================================================================================
+Expected Skills (Job Description): Docker Java
+Candidate Name: Witty
+Candidate Skills: SQL, Microservices, C#, Azure, XML, Xamarin, NET, Angular
+Similarity Score: 0.6270
+================================================================================
+
+================================================================================
+SKILLS FILTERING DEBUG - 2025-09-04 19:41:57
+================================================================================
+Expected Skills (Job Description): Docker Java
+Candidate Name: Graceful Iguana
+Candidate Skills: SQL, MongoDB, C#, Django, ETL, Node JS, Angular, Flutter
+Similarity Score: 0.6371
+================================================================================
+
+================================================================================
+SKILLS FILTERING DEBUG - 2025-09-04 19:41:57
+================================================================================
+Expected Skills (Job Description): Docker Java
+Candidate Name: Noble Hedgehog
+Candidate Skills: Next JS, React, React Native, Ruby on Rails, TypeScript
+Similarity Score: 0.6166
+================================================================================
+
+================================================================================
+SKILLS FILTERING DEBUG - 2025-09-04 19:41:57
+================================================================================
+Expected Skills (Job Description): Docker Java
+Candidate Name: Spirited Dolphin
+Candidate Skills: Python, Machine Learning
+Similarity Score: 0.6463
+================================================================================
+
+================================================================================
+SKILLS FILTERING DEBUG - 2025-09-04 19:41:57
+================================================================================
+Expected Skills (Job Description): Docker Java
+Candidate Name: Loyal Chinchilla
+Candidate Skills: SQL, JavaScript, Arduino, Figma, C++, HTML/CSS, Java, Agile, NET, Angular, TypeScript
+Similarity Score: 0.6486
+================================================================================
+
+================================================================================
+SKILLS FILTERING DEBUG - 2025-09-04 19:41:57
+================================================================================
+Expected Skills (Job Description): Docker Java
+Candidate Name: Reliable Cat
+Candidate Skills: SQL, REST APIs
+Similarity Score: 0.5875
+================================================================================
+
+================================================================================
+SKILLS FILTERING DEBUG - 2025-09-04 19:41:57
+================================================================================
+Expected Skills (Job Description): Docker Java
+Candidate Name: 
+Candidate Skills: Rust, Redux, MongoDB, React, Express, Next JS
+Similarity Score: 0.6272
+================================================================================
+
+================================================================================
+SKILLS FILTERING DEBUG - 2025-09-04 19:41:57
+================================================================================
+Expected Skills (Job Description): Docker Java
+Candidate Name: Graceful Raccoon
+Candidate Skills: Content Creation
+Similarity Score: 0.5566
+================================================================================
+
+================================================================================
+SKILLS FILTERING DEBUG - 2025-09-04 19:41:57
+================================================================================
+Expected Skills (Job Description): Docker Java
+Candidate Name: Witty Snake
+Candidate Skills: Amazon Web Services, Docker, Django, Google Cloud Platform, GraphQL, Java, MongoDB, Python, React, SQL, TypeScript, Kubernetes, Angular, Terraform, PostgreSQL, IoT, Scala
+Similarity Score: 0.7308
+================================================================================
+
+================================================================================
+SKILLS FILTERING DEBUG - 2025-09-04 19:41:57
+================================================================================
+Expected Skills (Job Description): Docker Java
+Candidate Name: Mighty Viper
+Candidate Skills: Machine Learning, UI/UX Design, Web Scraping
+Similarity Score: 0.5688
+================================================================================
+
+================================================================================
+SKILLS FILTERING DEBUG - 2025-09-04 19:41:57
+================================================================================
+Expected Skills (Job Description): Docker Java
+Candidate Name: Delightful
+Candidate Skills: Figma, PHP, Python, React, React Native, TypeScript, Cypress, TailwindCSS
+Similarity Score: 0.5880
+================================================================================
+
+================================================================================
+SKILLS FILTERING DEBUG - 2025-09-04 19:41:57
+================================================================================
+Expected Skills (Job Description): Docker Java
+Candidate Name: Brave Tiger
+Candidate Skills: Redux, MongoDB, React, Express, TailwindCSS, Next JS, Node JS, TypeScript
+Similarity Score: 0.6281
+================================================================================
+
+================================================================================
+SKILLS FILTERING DEBUG - 2025-09-04 19:41:57
+================================================================================
+Expected Skills (Job Description): Docker Java
+Candidate Name: Calm Fox
+Candidate Skills: Node JS, JavaScript, REST APIs, C#, Python, Java, NoSQL, SQL, Amazon Web Services, PHP, Content Creation, XML, NET, Vue JS
+Similarity Score: 0.6441
+================================================================================
+
+================================================================================
+SKILLS FILTERING DEBUG - 2025-09-04 19:41:57
+================================================================================
+Expected Skills (Job Description): Docker Java
+Candidate Name: Vibrant Jaguar
+Candidate Skills: JavaScript, Lua, Amazon Web Services, Jest, MongoDB, Nest JS, Docker, React, Java, TypeScript, Node JS, Angular, TailwindCSS
+Similarity Score: 0.7097
+================================================================================
+
+================================================================================
+SKILLS FILTERING DEBUG - 2025-09-04 19:41:57
+================================================================================
+Expected Skills (Job Description): Docker Java
+Candidate Name: Clever Kangaroo
+Candidate Skills: JavaScript, HTML/CSS, Java, Python
+Similarity Score: 0.6985
+================================================================================
+
+================================================================================
+SKILLS FILTERING DEBUG - 2025-09-04 19:41:57
+================================================================================
+Expected Skills (Job Description): Docker Java
+Candidate Name: Strong Quail
+Candidate Skills: SQL, C#, HTML/CSS, React, Agile, Angular
+Similarity Score: 0.6089
+================================================================================
+
+================================================================================
+SKILLS FILTERING DEBUG - 2025-09-04 19:41:57
+================================================================================
+Expected Skills (Job Description): Docker Java
+Candidate Name: Gentle Snake
+Candidate Skills: Amazon Web Services, Jenkins, Kafka
+Similarity Score: 0.7268
+================================================================================
+
+================================================================================
+SKILLS FILTERING DEBUG - 2025-09-04 19:41:57
+================================================================================
+Expected Skills (Job Description): Docker Java
+Candidate Name: Delightful
+Candidate Skills: Figma, Wix, React, Java, SQL, JavaScript, Machine Learning, MongoDB, Excel, Express, Jenkins, TypeScript, C++, HTML/CSS, Python, Angular, Bootstrap, SAP, Tensorflow, Pandas, Node JS
+Similarity Score: 0.6401
+================================================================================
+
+================================================================================
+SKILLS FILTERING DEBUG - 2025-09-04 19:41:57
+================================================================================
+Expected Skills (Job Description): Docker Java
+Candidate Name: 
+Candidate Skills: SQL, C#, Docker, HTML/CSS, PostgreSQL, Vue JS, Angular
+Similarity Score: 0.7276
+================================================================================
+
+================================================================================
+SKILLS FILTERING DEBUG - 2025-09-04 19:41:57
+================================================================================
+Expected Skills (Job Description): Docker Java
+Candidate Name: Brave Tapir
+Candidate Skills: SQL, JavaScript, Node JS, REST APIs, PHP, HTML/CSS, Java, ETL, PostgreSQL, Photoshop, GraphQL, TypeScript
+Similarity Score: 0.6351
+================================================================================
+
+================================================================================
+SKILLS FILTERING DEBUG - 2025-09-04 19:41:57
+================================================================================
+Expected Skills (Job Description): Docker Java
+Candidate Name: Daring
+Candidate Skills: Laravel, Vue JS
+Similarity Score: 0.6077
+================================================================================
+
+================================================================================
+SKILLS FILTERING DEBUG - 2025-09-04 19:41:57
+================================================================================
+Expected Skills (Job Description): Docker Java
+Candidate Name: Cheerful Octopus
+Candidate Skills: SQL, JavaScript, REST APIs, MongoDB, C#, Excel, Azure, HTML/CSS, Java, Angular, NET
+Similarity Score: 0.6486
+================================================================================
+
+================================================================================
+SKILLS FILTERING DEBUG - 2025-09-04 19:41:57
+================================================================================
+Expected Skills (Job Description): Docker Java
+Candidate Name: Kind Ostrich
+Candidate Skills: Project Management, Amazon Web Services, Docker, Django, React
+Similarity Score: 0.7027
+================================================================================
+
+================================================================================
+SKILLS FILTERING DEBUG - 2025-09-04 19:41:57
+================================================================================
+Expected Skills (Job Description): Docker Java
+Candidate Name: Fearless Ostrich
+Candidate Skills: Vue JS, Figma, Nest JS, React Native, React, UI/UX Design, Node JS, TypeScript
+Similarity Score: 0.6186
+================================================================================
+
+================================================================================
+SKILLS FILTERING DEBUG - 2025-09-04 19:41:57
+================================================================================
+Expected Skills (Job Description): Docker Java
+Candidate Name: Hilarious Rabbit
+Candidate Skills: Python, Power BI
+Similarity Score: 0.5944
+================================================================================
+
+================================================================================
+SKILLS FILTERING DEBUG - 2025-09-04 19:41:57
+================================================================================
+Expected Skills (Job Description): Docker Java
+Candidate Name: Happy Tapir
+Candidate Skills: SQL, JavaScript, Rust, C++, Docker, PHP, React, Django, Java, PostgreSQL, Python, Flask, Node JS, TypeScript
+Similarity Score: 0.6998
+================================================================================
+
+================================================================================
+SKILLS FILTERING DEBUG - 2025-09-04 19:41:57
+================================================================================
+Expected Skills (Job Description): Docker Java
+Candidate Name: Energetic Goat
+Candidate Skills: React
+Similarity Score: 0.6187
+================================================================================
+
+================================================================================
+SKILLS FILTERING DEBUG - 2025-09-04 19:41:57
+================================================================================
+Expected Skills (Job Description): Docker Java
+Candidate Name: Intelligent
+Candidate Skills: Kubernetes, Docker, TypeScript, SQL, Grafana, Amazon Web Services, Jenkins, Java, GoLang, REST APIs, Microservices, Angular, HTML/CSS, MongoDB, Python
+Similarity Score: 0.7410
+================================================================================
+
+================================================================================
+SKILLS FILTERING DEBUG - 2025-09-04 19:41:57
+================================================================================
+Expected Skills (Job Description): Docker Java
+Candidate Name: Calm Xerus
+Candidate Skills: C#, Java, Azure, C++
+Similarity Score: 0.6961
+================================================================================
+
+================================================================================
+SKILLS FILTERING DEBUG - 2025-09-04 19:41:57
+================================================================================
+Expected Skills (Job Description): Docker Java
+Candidate Name: Magical Snake
+Candidate Skills: Java, React, SQL, Vue JS, PostgreSQL, Elasticsearch, OAuth, Kafka
+Similarity Score: 0.7307
+================================================================================
+
+================================================================================
+SKILLS FILTERING DEBUG - 2025-09-04 19:41:57
+================================================================================
+Expected Skills (Job Description): Docker Java
+Candidate Name: Clever Monkey
+Candidate Skills: Data Analysis, Docker, Microservices
+Similarity Score: 0.7413
+================================================================================
+
+================================================================================
+SKILLS FILTERING DEBUG - 2025-09-04 19:41:57
+================================================================================
+Expected Skills (Job Description): Docker Java
+Candidate Name: Playful Snake
+Candidate Skills: Docker, Kubernetes
+Similarity Score: 0.8539
+================================================================================
+
+================================================================================
+SKILLS FILTERING DEBUG - 2025-09-04 19:41:57
+================================================================================
+Expected Skills (Job Description): Docker Java
+Candidate Name: Optimistic Iguana
+Candidate Skills: Python, React, React Native
+Similarity Score: 0.6470
+================================================================================
+
+================================================================================
+SKILLS FILTERING DEBUG - 2025-09-04 19:41:57
+================================================================================
+Expected Skills (Job Description): Docker Java
+Candidate Name: 
+Candidate Skills: REST APIs, TypeScript, Laravel, SQL, Amazon Web Services, Java, PHP, Node JS, Quantitative Trading (Quant Trading), React, Rust, Python, WebSockets, JavaScript, Machine Learning, Google Cloud Platform, Vue JS
+Similarity Score: 0.6391
+================================================================================
+
+================================================================================
+SKILLS FILTERING DEBUG - 2025-09-04 19:41:57
+================================================================================
+Expected Skills (Job Description): Docker Java
+Candidate Name: Joyful Urchin
+Candidate Skills: GraphQL, Next JS, React, React Native, TypeScript
+Similarity Score: 0.6296
+================================================================================
+
+================================================================================
+SKILLS FILTERING DEBUG - 2025-09-04 19:41:57
+================================================================================
+Expected Skills (Job Description): Docker Java
+Candidate Name: Cheerful Chinchilla
+Candidate Skills: SQL, C#, Unity, Excel, PHP, HTML/CSS
+Similarity Score: 0.6028
+================================================================================
+
+================================================================================
+SKILLS FILTERING DEBUG - 2025-09-04 19:41:57
+================================================================================
+Expected Skills (Job Description): Docker Java
+Candidate Name: Spirited Ibex
+Candidate Skills: SQL, Angular, NET, Microservices
+Similarity Score: 0.6151
+================================================================================
+
+================================================================================
+SKILLS FILTERING DEBUG - 2025-09-04 19:41:57
+================================================================================
+Expected Skills (Job Description): Docker Java
+Candidate Name: Vibrant Koala
+Candidate Skills: REST APIs, Java, Machine Learning, Microservices, Data Analysis
+Similarity Score: 0.7186
+================================================================================
+
+================================================================================
+SKILLS FILTERING DEBUG - 2025-09-04 19:41:57
+================================================================================
+Expected Skills (Job Description): Docker Java
+Candidate Name: Incredible Yak
+Candidate Skills: Machine Learning, Nest JS, Azure, Docker, React Native, React, Express, Computer Vision, Python, Next JS, TailwindCSS
+Similarity Score: 0.6784
+================================================================================
+
+================================================================================
+SKILLS FILTERING DEBUG - 2025-09-04 19:41:57
+================================================================================
+Expected Skills (Job Description): Docker Java
+Candidate Name: Clever Chinchilla
+Candidate Skills: JavaScript, Power Automate, Power BI, C#, Azure, PHP, HTML/CSS, React, Java, NET, Angular
+Similarity Score: 0.6414
+================================================================================
+
+================================================================================
+SKILLS FILTERING DEBUG - 2025-09-04 19:41:57
+================================================================================
+Expected Skills (Job Description): Docker Java
+Candidate Name: Loyal
+Candidate Skills: JavaScript, C#, Azure, HTML/CSS, UI/UX Design, Java, Vue JS
+Similarity Score: 0.6701
+================================================================================
+
+================================================================================
+SKILLS FILTERING DEBUG - 2025-09-04 19:41:57
+================================================================================
+Expected Skills (Job Description): Docker Java
+Candidate Name: Smart Cat
+Candidate Skills: React Native, React, Express, Splunk, Node JS
+Similarity Score: 0.6413
+================================================================================
+
+================================================================================
+SKILLS FILTERING DEBUG - 2025-09-04 19:41:57
+================================================================================
+Expected Skills (Job Description): Docker Java
+Candidate Name: Vibrant Dog
+Candidate Skills: Python, SQL, Flask, WebSockets
+Similarity Score: 0.6261
+================================================================================
+
+================================================================================
+SKILLS FILTERING DEBUG - 2025-09-04 19:41:57
+================================================================================
+Expected Skills (Job Description): Docker Java
+Candidate Name: Noble Unicorn
+Candidate Skills: Django, React
+Similarity Score: 0.6392
+================================================================================
+
+================================================================================
+SKILLS FILTERING DEBUG - 2025-09-04 19:41:57
+================================================================================
+Expected Skills (Job Description): Docker Java
+Candidate Name: Thoughtful
+Candidate Skills: Bootstrap, C#, XML, C++, Agile
+Similarity Score: 0.6284
+================================================================================
+
+================================================================================
+SKILLS FILTERING DEBUG - 2025-09-04 19:41:57
+================================================================================
+Expected Skills (Job Description): Docker Java
+Candidate Name: Calm Bear
+Candidate Skills: Agile, Blockchain, REST APIs
+Similarity Score: 0.6096
+================================================================================
+
+================================================================================
+SKILLS FILTERING DEBUG - 2025-09-04 19:41:57
+================================================================================
+Expected Skills (Job Description): Docker Java
+Candidate Name: Sincere
+Candidate Skills: Vue JS, MongoDB, PHP, HTML/CSS, Python, Node JS, Angular, C
+Similarity Score: 0.6317
+================================================================================
+
+================================================================================
+SKILLS FILTERING DEBUG - 2025-09-04 19:41:57
+================================================================================
+Expected Skills (Job Description): Docker Java
+Candidate Name: Hopeful Fox
+Candidate Skills: Amazon Web Services, Unity, Wireframing
+Similarity Score: 0.6419
+================================================================================
+
+================================================================================
+SKILLS FILTERING DEBUG - 2025-09-04 19:41:57
+================================================================================
+Expected Skills (Job Description): Docker Java
+Candidate Name: Optimistic Ostrich
+Candidate Skills: REST APIs, Agile, Java, Splunk, Angular, Microservices, Jenkins
+Similarity Score: 0.7128
+================================================================================
